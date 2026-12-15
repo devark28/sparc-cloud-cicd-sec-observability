@@ -1,6 +1,5 @@
 name: CI
 
-# Event: when does this workflow run?
 on:
   push:
     branches: [main]
