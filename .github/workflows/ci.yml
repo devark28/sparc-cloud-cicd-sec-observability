@@ -44,4 +44,3 @@ jobs:
         with:
           name: my-site
           path: site/
-      - run: exit 1
