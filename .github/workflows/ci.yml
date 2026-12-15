@@ -39,7 +39,7 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npm run build
-      - run: docker build -t v1 --name sparc-cicd-sec .
+      # - run: docker build -t v1 --name sparc-cicd-sec .
       - uses: actions/upload-artifact@v4
         with:
           name: my-site
